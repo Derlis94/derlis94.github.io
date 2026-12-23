@@ -3,7 +3,7 @@ import tailwindcss from '@tailwindcss/vite'
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 
-const cv = 'documents/CV_Derlis_Escobar_Publico_v1.1.pdf'
+const assets = ['documents/CV_Derlis_Escobar_Publico_v1.1.pdf', 'profile.jpg']
 
 export default defineConfig({
   base: '/',
@@ -11,13 +11,14 @@ export default defineConfig({
     react(),
     tailwindcss(),
     {
-      name: 'cv-publico',
+      name: 'recursos-publicos',
       apply: 'build',
       buildStart() {
-        this.emitFile({ type: 'asset', fileName: cv, source: readFileSync('public/' + cv) })
+        for (const fileName of assets) {
+          this.emitFile({ type: 'asset', fileName, source: readFileSync('public/' + fileName) })
+        }
       },
     },
   ],
-  // Las capturas requieren revisión antes de incorporarlas al sitio.
   build: { copyPublicDir: false },
 })
