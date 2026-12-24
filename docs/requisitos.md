@@ -119,7 +119,7 @@ Perfil técnico-administrativo con más de dos años de experiencia laboral. Act
 | Proyecto | Descripción | Tecnologías | Estado |
 |---|---|---|---|
 | Registro de ingresos y egresos | Aplicación web para registrar, editar, eliminar, consultar y filtrar movimientos financieros. | Python, Flask, SQLite | Proyecto personal; repositorio pendiente de publicación |
-| Importación de datos a PostgreSQL | Creación de tablas y carga de datos desde CSV con consultas SQL. | PostgreSQL, SQL, CSV, pgAdmin | Práctica técnica; repositorio pendiente de publicación |
+| Importación de datos a PostgreSQL | Creación de tablas y carga de datos desde CSV con consultas SQL. | PostgreSQL, SQL, CSV, pgAdmin | Práctica técnica sin repositorio independiente |
 | Portafolio profesional | Sitio responsive y modular de presentación profesional. | React, TypeScript, Tailwind CSS, Vite | Incluir como proyecto cuando esté implementado |
 
 No usar datos de producción, credenciales, registros reales de clientes ni capturas que revelen información privada. Las capturas originales del software deberán validarse antes de incorporarlas. No enlazar a repositorios inexistentes: mientras estén pendientes, mostrar estado textual. Un proyecto futuro de laboratorio de soporte y redes queda fuera del alcance inicial hasta que exista.
@@ -233,6 +233,6 @@ Modelo de datos: perfil con nombre, titular, introducción, ubicación y contact
 
 ## 10. Pendientes y decisiones asumidas
 
-**Pendientes del titular:** enviar fotografía real, proporcionar URL pública de LinkedIn y aprobar vista previa final. Los repositorios y capturas se incorporarán cuando estén publicados y sanitizados. Confirmar que se mantiene el correo aprobado y el CV público v1.1 antes de publicar.
+**Pendientes del titular:** enviar fotografía real, proporcionar URL pública de LinkedIn y aprobar vista previa final. Se mantienen las capturas autorizadas. Solo se prevén dos repositorios, derlis94.github.io y registro-ingresos-egresos. El segundo sigue pendiente de publicación. Confirmar que se mantiene el correo aprobado y el CV público v1.1 antes de publicar.
 
 **Decisiones técnicas propuestas (no bloquean el inicio):** paleta del tema claro, persistencia local de tema, tipografías Inter y JetBrains Mono, CSS como primera opción de animación y uso de GitHub Actions tras revisar la configuración existente. No se crearán cuentas, instalarán dependencias, modificarán archivos del sitio ni publicarán cambios durante esta fase de planificación.

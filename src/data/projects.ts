@@ -10,6 +10,7 @@ export const projects: Project[] = [
   {
     title: 'Registro de ingresos y egresos',
     category: 'Proyecto personal',
+    repositoryStatus: 'Repositorio pendiente de publicación',
     preview: resumenPreview,
     technologies: ['Python', 'Flask', 'SQLite', 'Jinja'],
     description: 'Aplicación web para registrar, consultar, editar y eliminar movimientos financieros. El resumen de caja calcula los ingresos y egresos en guaraníes.',

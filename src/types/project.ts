@@ -11,6 +11,7 @@ type ProjectInfo = {
 
 export type Project = ProjectInfo & {
   category: string
+  repositoryStatus?: string
   description: string
   details: string[]
   preview: string

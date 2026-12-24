@@ -22,7 +22,9 @@ export function ProjectCard({ project }: { project: Project }) {
             {project.details.map(item => <li key={item}>{item}</li>)}
           </ul>
         </details>
-        <p className="mt-2 border-t border-line pt-3 text-sm text-muted">Repositorio pendiente de publicación</p>
+        {project.repositoryStatus && (
+          <p className="mt-2 border-t border-line pt-3 text-sm text-muted">{project.repositoryStatus}</p>
+        )}
       </div>
     </article>
   )
