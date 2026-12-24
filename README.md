@@ -14,7 +14,7 @@ Usar Node.js 24 LTS y npm 11 desde la raíz del repositorio.
 
 Vite sirve public en desarrollo. Mantener el servidor local.
 La compilación incluye solo public/profile.jpg y el CV público v1.1 de public/documents.
-Las capturas aprobadas se reservan para la sección completa de proyectos.
+Las galerías importan copias WebP desde src/assets/projects. Los JPG originales se conservan en public/images/projects y no se copian a dist.
 
 La ruta base es / para https://derlis94.github.io/. Antes de publicar se
 requieren revisión de dist, confirmación de la configuración de GitHub Pages

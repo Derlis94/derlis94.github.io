@@ -1,10 +1,11 @@
-import { Skills } from './sections/Skills'
-import { Experience } from './sections/Experience'
-import { About } from './sections/About'
-import { Database, Wallet } from 'lucide-react'
+import { Footer } from './components/Footer'
 import { Navbar } from './components/Navbar'
+import { About } from './sections/About'
+import { Contact } from './sections/Contact'
+import { Experience } from './sections/Experience'
 import { Hero } from './sections/Hero'
-import { profile } from './data/profile'
+import { Projects } from './sections/Projects'
+import { Skills } from './sections/Skills'
 
 export default function App() {
   return (
@@ -16,20 +17,12 @@ export default function App() {
         <div className="wrap">
           <About />
           <Experience />
-          <section id="proyectos" tabIndex={-1} className="strip">
-            <h2>Proyectos</h2>
-            <div className="grid gap-4 sm:grid-cols-2">
-              <article className="card"><Wallet aria-hidden /><h3>Registro de ingresos y egresos</h3><p>Python · Flask · SQLite</p></article>
-              <article className="card"><Database aria-hidden /><h3>Importación de datos a PostgreSQL</h3><p>SQL · CSV · pgAdmin</p></article>
-            </div>
-          </section>
+          <Projects />
           <Skills />
-          <section id="contacto" tabIndex={-1} className="strip">
-            <h2>Contacto</h2>
-            <a className="link text-accent underline underline-offset-4" href={'mailto:' + profile.email}>{profile.email}</a>
-          </section>
+          <Contact />
         </div>
       </main>
+      <Footer />
     </>
   )
 }

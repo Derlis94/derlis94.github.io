@@ -84,3 +84,4 @@ h3 { @apply mt-4 mb-2 text-lg leading-snug font-semibold; }
   body, header, a, button, .card, .status { transition: background-color .18s, color .18s, transform .18s; }
   .btn:hover { transform: translateY(-2px); }
 }
+html:has(dialog[open]) { overflow: hidden; }
