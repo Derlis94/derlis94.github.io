@@ -13,7 +13,7 @@ Usar Node.js 24 LTS y npm 11 desde la raíz del repositorio.
 ## Recursos y publicación
 
 Vite sirve public en desarrollo. Mantener el servidor local.
-La compilación incluye solo public/profile.jpg y el CV público v1.1 de public/documents.
+vite.config.ts limita los recursos de public al CV v1.1, el retrato JPG de Open Graph, las variantes WebP de 448 y 800 px, el favicon, robots.txt y sitemap.xml.
 Las galerías importan copias WebP desde src/assets/projects. Los JPG originales se conservan en public/images/projects y no se copian a dist.
 
 La ruta base es / para https://derlis94.github.io/. Antes de publicar se

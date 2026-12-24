@@ -1,3 +1,5 @@
+import resumenPreview from '../assets/projects/resumen-preview.webp'
+import postgresPreview from '../assets/projects/postgresql-preview.webp'
 import resumen from '../assets/projects/resumen.webp'
 import nuevo from '../assets/projects/nuevo.webp'
 import filtros from '../assets/projects/filtros.webp'
@@ -8,6 +10,7 @@ export const projects: Project[] = [
   {
     title: 'Registro de ingresos y egresos',
     category: 'Proyecto personal',
+    preview: resumenPreview,
     technologies: ['Python', 'Flask', 'SQLite', 'Jinja'],
     description: 'Aplicación web para registrar, consultar, editar y eliminar movimientos financieros. El resumen de caja calcula los ingresos y egresos en guaraníes.',
     details: [
@@ -24,6 +27,7 @@ export const projects: Project[] = [
   {
     title: 'Importación de datos a PostgreSQL',
     category: 'Práctica técnica',
+    preview: postgresPreview,
     technologies: ['PostgreSQL', 'SQL', 'CSV', 'pgAdmin'],
     description: 'Creación de tablas en PostgreSQL e importación de datos desde archivos CSV. Uso de pgAdmin para consultar los datos con SQL.',
     details: [

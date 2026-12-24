@@ -2,12 +2,13 @@ import { useRef, useState } from 'react'
 import { ChevronLeft, ChevronRight, Maximize2, X, ZoomIn, ZoomOut } from 'lucide-react'
 import type { Project } from '../types/project'
 
-export function ProjectGallery({ title, screenshots }: Pick<Project, 'title' | 'screenshots'>) {
+export function ProjectGallery({ title, screenshots, preview }: Pick<Project, 'title' | 'screenshots' | 'preview'>) {
   const dialog = useRef<HTMLDialogElement>(null)
   const [index, setIndex] = useState(0)
   const [zoom, setZoom] = useState(false)
   const current = screenshots[index]
   const count = screenshots.length
+  const action = count === 1 ? 'Ampliar' : `Ver ${count} capturas`
   const Zoom = zoom ? ZoomOut : ZoomIn
 
   function move(step: number) {
@@ -17,13 +18,13 @@ export function ProjectGallery({ title, screenshots }: Pick<Project, 'title' | '
 
   return (
     <div className="min-w-0">
-      <button type="button" aria-haspopup="dialog" aria-label={`Ver capturas de ${title}`}
+      <button type="button" aria-haspopup="dialog" aria-label={`${action} de ${title}`}
         className="group relative block aspect-video w-full rounded-xl bg-page p-2"
         onClick={() => dialog.current?.showModal()}>
-        <img className="size-full object-contain" src={screenshots[0].src}
+        <img className="size-full object-contain" src={preview} width={800} height={450}
           alt={screenshots[0].alt} loading="lazy" decoding="async" />
         <span className="absolute right-3 bottom-3 flex items-center gap-2 rounded-lg border border-line bg-panel px-3 py-2 text-sm font-semibold shadow-md group-hover:text-accent">
-          <Maximize2 size={16} aria-hidden /> {count === 1 ? 'Ampliar' : `Ver ${count} capturas`}
+          <Maximize2 size={16} aria-hidden /> {action}
         </span>
       </button>
 

@@ -5,7 +5,7 @@ import { ProjectGallery } from './ProjectGallery'
 export function ProjectCard({ project }: { project: Project }) {
   return (
     <article className="card grid min-w-0 gap-6 p-4 sm:p-7 lg:grid-cols-2 lg:items-center lg:gap-9">
-      <ProjectGallery title={project.title} screenshots={project.screenshots} />
+      <ProjectGallery preview={project.preview} title={project.title} screenshots={project.screenshots} />
       <div className="min-w-0">
         <p className="text-sm font-semibold text-accent">{project.category}</p>
         <h3 className="mt-2 text-2xl tracking-tight">{project.title}</h3>

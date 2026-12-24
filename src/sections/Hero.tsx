@@ -25,7 +25,14 @@ export function Hero() {
         </div>
       </div>
       <div className="portrait">
-        <img src="/profile.jpg" alt="Derlis Escobar" className="size-full rounded-3xl object-cover object-top" />
+        <img
+          src="/profile-800.webp"
+          srcSet="/profile-448.webp 448w, /profile-800.webp 800w"
+          sizes="(max-width: 767px) 224px, (max-width: 1200px) 31vw, 384px"
+          width={800} height={1000} fetchPriority="high"
+          alt="Retrato de Derlis Escobar"
+          className="size-full rounded-3xl object-cover object-top"
+        />
         <span className="status">Disponible a tiempo completo</span>
       </div>
     </section>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://derlis94.github.io/sitemap.xml

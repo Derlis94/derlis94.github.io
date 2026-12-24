@@ -13,6 +13,7 @@ export type Project = ProjectInfo & {
   category: string
   description: string
   details: string[]
+  preview: string
   screenshots: [Screenshot, ...Screenshot[]]
 }
 

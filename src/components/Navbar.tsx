@@ -54,7 +54,7 @@ export function Navbar() {
           }
         }}>
         <a className="lg:order-[-2] mr-auto text-2xl font-extrabold tracking-tighter" href="#inicio"
-          aria-label="Derlis Escobar, inicio" onClick={() => setOpen(false)}>
+          aria-label="DE. Derlis Escobar, inicio" onClick={() => setOpen(false)}>
           DE<span className="text-accent">.</span>
         </a>
         <ThemeToggle />
