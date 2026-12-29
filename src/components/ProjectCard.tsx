@@ -1,4 +1,4 @@
-import { ChevronDown } from 'lucide-react'
+import { ArrowUpRight, ChevronDown, GitBranch } from 'lucide-react'
 import type { Project } from '../types/project'
 import { ProjectGallery } from './ProjectGallery'
 
@@ -22,8 +22,15 @@ export function ProjectCard({ project }: { project: Project }) {
             {project.details.map(item => <li key={item}>{item}</li>)}
           </ul>
         </details>
-        {project.repositoryStatus && (
-          <p className="mt-2 border-t border-line pt-3 text-sm text-muted">{project.repositoryStatus}</p>
+        {project.repositoryUrl && (
+          <div className="mt-2 border-t border-line pt-3">
+            <a className="btn" href={project.repositoryUrl} target="_blank" rel="noopener noreferrer">
+              <GitBranch aria-hidden />
+              Ver código en GitHub
+              <ArrowUpRight aria-hidden />
+              <span className="sr-only"> (se abre en una pestaña nueva)</span>
+            </a>
+          </div>
         )}
       </div>
     </article>

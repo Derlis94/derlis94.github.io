@@ -1,12 +1,12 @@
 # Portafolio profesional de Derlis Escobar
 
-Sitio estático en español para presentar mi experiencia en soporte TI, Help Desk y aplicaciones empresariales, así como mis proyectos con bases de datos. La versión candidata v1.0.0 está preparada para la raíz de [derlis94.github.io](https://derlis94.github.io/). La publicación se confirma al verificar el sitio después del despliegue.
+Sitio estático en español para presentar mi experiencia en soporte TI, Help Desk y aplicaciones empresariales, así como mis proyectos con bases de datos. Sitio público en [derlis94.github.io](https://derlis94.github.io/).
 
 ## Funcionalidades
 
 - Navegación por secciones, menú móvil y temas oscuro y claro con preferencia local.
 - Trayectoria, formación, competencias y un caso de diagnóstico de conectividad.
-- Proyectos con capturas ampliables y navegación mediante teclado. El registro financiero usa datos ficticios y su repositorio independiente, `registro-ingresos-egresos`, está pendiente. La práctica de PostgreSQL se documenta aquí mismo.
+- Proyectos con capturas ampliables y navegación mediante teclado. El [registro financiero](https://github.com/Derlis94/registro-ingresos-egresos) usa datos ficticios. La práctica de PostgreSQL se documenta aquí mismo.
 - Contacto por correo y GitHub, con descarga del CV público v1.1.
 
 ## Desarrollo local

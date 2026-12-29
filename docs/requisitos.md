@@ -118,7 +118,7 @@ Perfil técnico-administrativo con más de dos años de experiencia laboral. Act
 
 | Proyecto | Descripción | Tecnologías | Estado |
 |---|---|---|---|
-| Registro de ingresos y egresos | Aplicación web para registrar, editar, eliminar, consultar y filtrar movimientos financieros. | Python, Flask, SQLite | Proyecto personal; repositorio pendiente de publicación |
+| Registro de ingresos y egresos | Aplicación web para registrar, editar, eliminar, consultar y filtrar movimientos financieros. | Python, Flask, SQLite | Proyecto personal con [repositorio público](https://github.com/Derlis94/registro-ingresos-egresos) |
 | Importación de datos a PostgreSQL | Creación de tablas y carga de datos desde CSV con consultas SQL. | PostgreSQL, SQL, CSV, pgAdmin | Práctica técnica sin repositorio independiente |
 | Portafolio profesional | Sitio responsive y modular de presentación profesional. | React, TypeScript, Tailwind CSS, Vite | Incluir como proyecto cuando esté implementado |
 
@@ -136,7 +136,7 @@ No usar datos de producción, credenciales, registros reales de clientes ni capt
 ### Contacto
 
 - Correo: derlisaeb@gmail.com.
-- GitHub: https://github.com/Derlis94 (cuenta declarada por el titular; repositorios pendientes).
+- GitHub: https://github.com/Derlis94 (cuenta del titular).
 - LinkedIn: enlace público pendiente. El enlace anterior a la pantalla de configuración no se usará.
 - CV: CV_Derlis_Escobar_Publico_v1.1.pdf, preparado sin teléfono.
 - Exclusión expresa: WhatsApp, número telefónico, dirección exacta y documento de identidad.
@@ -233,6 +233,6 @@ Modelo de datos: perfil con nombre, titular, introducción, ubicación y contact
 
 ## 10. Pendientes y decisiones asumidas
 
-**Pendientes del titular:** enviar fotografía real, proporcionar URL pública de LinkedIn y aprobar vista previa final. Se mantienen las capturas autorizadas. Solo se prevén dos repositorios, derlis94.github.io y registro-ingresos-egresos. El segundo sigue pendiente de publicación. Confirmar que se mantiene el correo aprobado y el CV público v1.1 antes de publicar.
+**Pendientes del titular:** enviar fotografía real, proporcionar URL pública de LinkedIn y aprobar vista previa final. Se mantienen las capturas autorizadas. Solo se prevén dos repositorios, derlis94.github.io y registro-ingresos-egresos. El proyecto financiero cuenta con un repositorio público verificado. Confirmar que se mantiene el correo aprobado y el CV público v1.1 antes de publicar.
 
 **Decisiones técnicas propuestas (no bloquean el inicio):** paleta del tema claro, persistencia local de tema, tipografías Inter y JetBrains Mono, CSS como primera opción de animación y uso de GitHub Actions tras revisar la configuración existente. No se crearán cuentas, instalarán dependencias, modificarán archivos del sitio ni publicarán cambios durante esta fase de planificación.
