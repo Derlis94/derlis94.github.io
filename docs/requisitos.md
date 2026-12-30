@@ -81,7 +81,7 @@ En teléfonos, apilar los bloques, preservar el orden de lectura, mostrar menú 
 | RF-05 | Proyectos destacados | Alta | Al menos dos tarjetas reales, con descripción, tecnología y estado; solo enlaces verificados. |
 | RF-06 | Competencias | Alta | Habilidades organizadas por categoría, sin porcentajes ni niveles inventados. |
 | RF-07 | Contacto | Alta | Enlace mailto al correo aprobado, perfil de GitHub, LinkedIn público verificado y descarga del PDF público. |
-| RF-08 | Descarga del CV | Alta | Abre o descarga CV_Derlis_Escobar_Publico_v1.1.pdf; no contiene teléfono; nunca se publica la versión privada. |
+| RF-08 | Descarga del CV | Alta | Abre o descarga CV_Derlis_Escobar_Publico_v1.2.pdf; no contiene teléfono; nunca se publica la versión privada. |
 | RF-09 | Selector de tema | Alta | Ambos temas funcionales y elección persistente cuando se dispone de almacenamiento local. |
 | RF-10 | Diseño adaptable | Alta | Navegación y contenido correctos en móvil, tablet y escritorio sin desplazamiento horizontal. |
 | RF-11 | Footer | Media | Identidad, enlaces útiles y acción de regresar al inicio. |
@@ -137,8 +137,8 @@ No usar datos de producción, credenciales, registros reales de clientes ni capt
 
 - Correo: derlisaeb@gmail.com.
 - GitHub: https://github.com/Derlis94 (cuenta del titular).
-- LinkedIn: enlace público pendiente. El enlace anterior a la pantalla de configuración no se usará.
-- CV: CV_Derlis_Escobar_Publico_v1.1.pdf, preparado sin teléfono.
+- LinkedIn: https://www.linkedin.com/in/derlis-escobar (perfil público confirmado).
+- CV: CV_Derlis_Escobar_Publico_v1.2.pdf, preparado sin teléfono.
 - Exclusión expresa: WhatsApp, número telefónico, dirección exacta y documento de identidad.
 
 ## 6. Arquitectura técnica
@@ -154,7 +154,7 @@ Derlis94.github.io/
 │   │   ├── profile.webp                 # retrato autorizado, pendiente
 │   │   └── projects/                   # capturas autorizadas, cuando existan
 │   ├── documents/
-│   │   └── CV_Derlis_Escobar_Publico_v1.1.pdf
+│   │   └── CV_Derlis_Escobar_Publico_v1.2.pdf
 │   └── favicon.svg
 ├── src/
 │   ├── components/
@@ -215,7 +215,7 @@ Modelo de datos: perfil con nombre, titular, introducción, ubicación y contact
 4. Calidad: revisar escritorio, móvil y tablet; navegación, foco, ambos temas, enlaces, PDF, contraste, responsive y reduced motion. Ejecutar build, lint, comprobación de tipos y mediciones disponibles.
 5. Entrega de vista previa: presentar el sitio al titular, recoger ajustes y obtener aprobación de publicación.
 6. Publicación: revisar configuración existente de GitHub Pages, preparar workflow de compilación y publicación de Vite según la configuración vigente, preservar historial y posibilidad de revertir; comprobar la URL pública.
-7. Continuidad: organizar GitHub y publicar proyectos sanitizados con README y capturas autorizadas; optimizar LinkedIn; actualizar después CV 1.2 con los enlaces verificados.
+7. Continuidad: organizar GitHub y publicar proyectos sanitizados con README y capturas autorizadas; mantener actualizados los enlaces del CV y del sitio.
 
 **Entregables:** código fuente del portafolio, README de ejecución local y publicación, build validado, CV público integrado, lista de pruebas y, previa aprobación y acceso, sitio publicado en la dirección existente.
 
@@ -233,6 +233,6 @@ Modelo de datos: perfil con nombre, titular, introducción, ubicación y contact
 
 ## 10. Pendientes y decisiones asumidas
 
-**Pendientes del titular:** enviar fotografía real, proporcionar URL pública de LinkedIn y aprobar vista previa final. Se mantienen las capturas autorizadas. Solo se prevén dos repositorios, derlis94.github.io y registro-ingresos-egresos. El proyecto financiero cuenta con un repositorio público verificado. Confirmar que se mantiene el correo aprobado y el CV público v1.1 antes de publicar.
+**Pendientes del titular:** aprobar la vista previa final de la versión 1.0.2. Se mantienen las capturas autorizadas. Solo se prevén dos repositorios, derlis94.github.io y registro-ingresos-egresos. El proyecto financiero cuenta con un repositorio público verificado. Confirmar que se mantiene el correo aprobado y el CV público v1.2 antes de publicar.
 
 **Decisiones técnicas propuestas (no bloquean el inicio):** paleta del tema claro, persistencia local de tema, tipografías Inter y JetBrains Mono, CSS como primera opción de animación y uso de GitHub Actions tras revisar la configuración existente. No se crearán cuentas, instalarán dependencias, modificarán archivos del sitio ni publicarán cambios durante esta fase de planificación.

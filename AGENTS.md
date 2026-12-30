@@ -25,8 +25,8 @@ Consulta `docs/requisitos.md` (la especificación v1.0 del proyecto) antes de im
 - Secciones: Inicio, Sobre mí, Experiencia, Proyectos, Competencias, Contacto y Footer.
 - Usar únicamente experiencias, habilidades y proyectos confirmados. No inventar certificaciones, porcentajes de dominio, testimonios, números de impacto ni experiencia laboral.
 - No inventar el retrato: hasta que exista fotografía autorizada, utilizar iniciales. Tampoco crear capturas falsas de los proyectos.
-- GitHub, LinkedIn y correo solamente con destinos reales; omitir enlaces pendientes. La URL de configuración de LinkedIn no es un perfil público.
-- Descargar exclusivamente `public/documents/CV_Derlis_Escobar_Publico_v1.1.pdf` cuando exista. No publicar número telefónico, WhatsApp, CV privado, dirección exacta, credenciales, archivos de clientes ni datos internos de la empresa.
+- GitHub, LinkedIn y correo solamente con destinos reales; omitir enlaces pendientes. Perfiles confirmados de [LinkedIn](https://www.linkedin.com/in/derlis-escobar) y [GitHub](https://github.com/Derlis94).
+- Descargar exclusivamente `public/documents/CV_Derlis_Escobar_Publico_v1.2.pdf` cuando exista. No publicar número telefónico, WhatsApp, CV privado, dirección exacta, credenciales, archivos de clientes ni datos internos de la empresa.
 
 ## Seguridad del repositorio y flujo de trabajo
 

@@ -10,7 +10,7 @@ const list = root => readdirSync(root, { recursive: true })
 
 const files = list('dist')
 const html = read('dist/index.html')
-const cv = 'documents/CV_Derlis_Escobar_Publico_v1.1.pdf'
+const cv = 'documents/CV_Derlis_Escobar_Publico_v1.2.pdf'
 const resources = [cv, 'profile.jpg', 'profile-448.webp', 'profile-800.webp',
   'favicon.svg', 'robots.txt', 'sitemap.xml']
 
@@ -55,5 +55,6 @@ test('La portada y los recursos apuntan a la raíz de GitHub Pages', () => {
   assert.ok(read('dist/robots.txt').includes(url + 'sitemap.xml'))
   const js = read('dist/' + files.find(file => file.endsWith('.js')))
   for (const path of [cv, 'profile-448.webp', 'profile-800.webp']) assert.ok(js.includes('/' + path))
+  assert.ok(js.includes('https://www.linkedin.com/in/derlis-escobar'))
   assert.ok(js.includes('Las capturas muestran datos ficticios'))
 })

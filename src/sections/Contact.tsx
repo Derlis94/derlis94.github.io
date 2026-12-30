@@ -1,4 +1,4 @@
-import { ArrowUpRight, Download, GitBranch, Mail } from 'lucide-react'
+import { ArrowUpRight, BriefcaseBusiness, Download, GitBranch, Mail } from 'lucide-react'
 import { profile } from '../data/profile'
 
 export function Contact() {
@@ -15,6 +15,7 @@ export function Contact() {
         </a>
         <div className="flex flex-wrap gap-3">
           <a className="btn" href={profile.github}><GitBranch aria-hidden /> GitHub <ArrowUpRight aria-hidden /></a>
+          <a className="btn" href={profile.linkedin}><BriefcaseBusiness aria-hidden /> LinkedIn <ArrowUpRight aria-hidden /></a>
           <a className="btn" href={profile.cv} download><Download aria-hidden /> Descargar CV (PDF)</a>
         </div>
       </div>

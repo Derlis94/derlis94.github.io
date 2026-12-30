@@ -7,7 +7,7 @@ Sitio estático en español para presentar mi experiencia en soporte TI, Help De
 - Navegación por secciones, menú móvil y temas oscuro y claro con preferencia local.
 - Trayectoria, formación, competencias y un caso de diagnóstico de conectividad.
 - Proyectos con capturas ampliables y navegación mediante teclado. El [registro financiero](https://github.com/Derlis94/registro-ingresos-egresos) usa datos ficticios. La práctica de PostgreSQL se documenta aquí mismo.
-- Contacto por correo y GitHub, con descarga del CV público v1.1.
+- Contacto por correo, [GitHub](https://github.com/Derlis94) y [LinkedIn](https://www.linkedin.com/in/derlis-escobar). La versión 1.0.2 ofrece la descarga de `public/documents/CV_Derlis_Escobar_Publico_v1.2.pdf`.
 
 ## Desarrollo local
 

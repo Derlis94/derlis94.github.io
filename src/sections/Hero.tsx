@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowUpRight, Download, GitBranch, Mail, MapPin } from 'lucide-react'
+import { ArrowDown, ArrowUpRight, BriefcaseBusiness, Download, GitBranch, Mail, MapPin } from 'lucide-react'
 import { profile } from '../data/profile'
 
 export function Hero() {
@@ -21,6 +21,7 @@ export function Hero() {
         </div>
         <div className="mt-6 flex flex-wrap gap-x-5 text-sm text-muted">
           <a className="link" href={profile.github}><GitBranch aria-hidden /> GitHub <ArrowUpRight size={14} aria-hidden /></a>
+          <a className="link" href={profile.linkedin}><BriefcaseBusiness aria-hidden /> LinkedIn <ArrowUpRight size={14} aria-hidden /></a>
           <a className="link" href={'mailto:' + profile.email}><Mail aria-hidden /> {profile.email}</a>
         </div>
       </div>

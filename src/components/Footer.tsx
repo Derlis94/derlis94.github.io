@@ -9,6 +9,7 @@ export function Footer() {
         <nav aria-label="Pie de página" className="flex flex-wrap items-center gap-5 text-sm text-muted">
           <a className="link" href={'mailto:' + profile.email}>Correo</a>
           <a className="link" href={profile.github}>GitHub</a>
+          <a className="link" href={profile.linkedin}>LinkedIn</a>
           <a className="link text-accent" href="#inicio">Volver al inicio <ArrowUp aria-hidden /></a>
         </nav>
       </div>
